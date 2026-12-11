@@ -1,0 +1,2 @@
+# FAKE lab secret for the demo
+api_key = demo-not-real
